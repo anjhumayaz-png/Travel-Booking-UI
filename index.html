@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TravelGo | Travel Booking</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <h2 class="logo">TravelGo</h2>
+  <nav>
+    <a href="#home" class="nav-link">Home</a>
+    <a href="#destinations" class="nav-link">Destinations</a>
+    <a href="#gallery" class="nav-link">Gallery</a>
+    <a href="#reviews" class="nav-link">Reviews</a>
+    <a href="#booking" class="nav-link">Book</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <h1>Explore The World</h1>
+    <p>Your journey begins here</p>
+    <button onclick="scrollToBooking()">Explore Now</button>
+  </div>
+</section>
+
+<!-- DESTINATIONS -->
+<section class="section" id="destinations">
+  <h2>Popular Destinations</h2>
+
+  <div class="destination-grid">
+    <div class="destination-card">
+      <img src="images/paris.jpg">
+      <div class="info">
+        <span class="badge">20% OFF</span>
+        <h3>Paris</h3>
+        <p>From ₹75,000</p>
+      </div>
+    </div>
+
+    <div class="destination-card">
+      <img src="images/maldives.jpg">
+      <div class="info">
+        <span class="badge">Hot Deal</span>
+        <h3>Maldives</h3>
+        <p>From ₹60,000</p>
+      </div>
+    </div>
+
+    <div class="destination-card">
+      <img src="images/dubai.jpg">
+      <div class="info">
+        <span class="badge">New</span>
+        <h3>Dubai</h3>
+        <p>From ₹45,000</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section" id="gallery">
+  <h2>Travel Gallery</h2>
+  <div class="gallery">
+    <img src="images/gallery1.jpg" onclick="openImage(this.src)">
+    <img src="images/gallery2.jpg" onclick="openImage(this.src)">
+    <img src="images/gallery3.jpg" onclick="openImage(this.src)">
+    <img src="images/gallery4.jpg" onclick="openImage(this.src)">
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section" id="reviews">
+  <h2>What Our Customers Say</h2>
+  <div class="reviews">
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p>Best travel experience ever!</p>
+      <h4>- Ayesha</h4>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p>Worth every rupee 💯</p>
+      <h4>- Rahman</h4>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="booking" id="booking">
+  <h2>Book Your Trip</h2>
+  <form id="bookingForm">
+    <input type="text" id="name" placeholder="Full Name">
+    <input type="email" id="email" placeholder="Email">
+    <input type="text" id="destination" placeholder="Destination">
+    <input type="date" id="date">
+    <button type="submit">Book Now</button>
+  </form>
+</section>
+
+<!-- IMAGE MODAL -->
+<div id="imageModal">
+  <span onclick="closeImage()">×</span>
+  <img id="modalImg">
+</div>
+
+<footer>
+  © 2026 TravelGo | Enjoy the Trip
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
